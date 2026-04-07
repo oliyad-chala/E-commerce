@@ -1,0 +1,2 @@
+app/(main)/requests/[id]/page.tsx(32,34): error TS2339: Property 'data' does not exist on type '{ role: any; }'.
+app/layout.tsx(2,8): error TS2882: Cannot find module or type declarations for side-effect import of './globals.css'.
